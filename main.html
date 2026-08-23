@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodWagon - Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <div class="logo-text">
+                <span class="food">food</span><span class="wagon">wagon</span>
+            </div>
+        </div>
+        <div class="location">
+            <span>📍</span>
+            <span>Mohammadpur Bus Stand, Dhaka</span>
+        </div>
+
+        <div class="header-right">
+            <button class="card-btn">
+                <i class="bi bi-cart3 fs-4"></i></button>
+            
+            <button class="login-btn">Login</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Are you starving?</h1>
+            <p>Within a few clicks, find meals that are accessible near you</p>
+            
+            <!-- Search Box -->
+            <div class="search-box">
+                <div class="toggle-buttons">
+                    <button class="toggle-btn active" id="deliveryBtn">🚗 Delivery</button>
+                    <button class="toggle-btn" id="pickupBtn">📍 Pickup</button>
+                </div>
+                
+                <div class="search-input-group">
+                    <input type="text" placeholder="Enter your address">
+                    <button class="find-btn">Find Food</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-image">
+            <!-- <div class="hero-image-box"></div> -->
+        </div>
+    </div>
+
+    <!-- Promotions Section -->
+    <div class="promotions">
+        <div class="promo-grid">
+            <!-- Card 1 -->
+            <div class="promo-card">
+                <div class="promo-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUzf9WBBJr2AIybGDeeuxK7TlJZYW0IZ4INeJe4VMJqw&s=10" alt="" srcset="">
+                    <span class="discount-badge">15% off</span>
+                </div>
+                <div class="promo-content">
+                    <h3>Greys Vage</h3>
+                    <p>6 days remaining</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="promo-card">
+                <div class="promo-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfs0IDEsyHS9lDf9vGBqooOGTNaYcC4p1tyUvfFmHk1g&s=10" alt="">
+                    <span class="discount-badge">10% off</span>
+                </div>
+                <div class="promo-content">
+                    <h3>Greys Vage</h3>
+                    <p>6 days remaining</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="promo-card">
+                <div class="promo-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaQx9m4_cBYixeT_kOkS5qiEFZE89JjKO4iCdbXmq7hA&s=10" alt="">
+                    <span class="discount-badge">25% off</span>
+                </div>
+                <div class="promo-content">
+                    <h3>Greys Vage</h3>
+                    <p>7 days remaining</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="promo-card">
+                <div class="promo-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe_rJsp2ZNoRw3eDqqzynxCwedOlA8sJh_KSL7IVTpszwhJCCS52Z-h8jM&s=10" alt="">
+                    <span class="discount-badge">20% off</span>
+                </div>
+                <div class="promo-content">
+                    <h3>Greys Vage</h3>
+                    <p>8 days remaining</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- How it works -->
+    <div class="how-it-works">
+        <h2>How does it work</h2>
+        <div class="steps-grid">
+            <div class="step">
+                <div class="step-icon">
+                    <i class="bi bi-geo-fill"></i>
+                </div>
+                <h3>Select location</h3>
+                <p>Enter your delivery address</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">
+                    <i class="bi bi-search-heart"></i>
+                </div>
+                <h3>Choose food</h3>
+                <p>Browse from thousands of restaurants</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">
+                    <i class="bi bi-credit-card"></i>
+                </div>
+                <h3>Easy payment</h3>
+                <p>Multiple secure payment options</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">
+                    <i class="bi bi-truck"></i>
+                </div>
+                <h3>Quick delivery</h3>
+                <p>Food delivered to your doorstep</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- All card -->
+     <div class="container my-5">
+        <!-- Product Type -->
+            <div class="product-type">
+                <h2> PIZZA</h2>
+            </div>
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card product-card">
+
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38"
+                            class="card-img-top"
+                            alt="Pizza">
+                        <h5 class="item-name">Delicious Pizza</h5>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="card-text">
+                            Freshly baked pizza with cheese and delicious toppings.
+                        </p>
+
+                        <div class="price-order">
+                            <span class="price">$12.99</span>
+                            <a href="#" class="btn btn-order">Order Now</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card product-card">
+
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349"
+                            class="card-img-top"
+                            alt="Burger">
+
+                        <h5 class="item-name">Classic Burger</h5>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="card-text">
+                            Juicy beef burger served with fresh vegetables.
+                        </p>
+
+                        <div class="price-order">
+                            <span class="price">$8.99</span>
+                            <a href="#" class="btn btn-order">Order Now</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card product-card">
+
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+                            class="card-img-top"
+                            alt="Food">
+
+                        <h5 class="item-name">Special Meal</h5>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="card-text">
+                            A tasty meal made with fresh and quality ingredients.
+                        </p>
+
+                        <div class="price-order">
+                            <span class="price">$10.99</span>
+                            <a href="#" class="btn btn-order">Order Now</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card product-card">
+
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add"
+                            class="card-img-top"
+                            alt="Sandwich">
+
+                        <h5 class="item-name">Chicken Sandwich</h5>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="card-text">
+                            Crispy chicken with fresh vegetables and sauce.
+                        </p>
+
+                        <div class="price-order">
+                            <span class="price">$9.99</span>
+                            <a href="#" class="btn btn-order">Order Now</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card product-card">
+
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+                            class="card-img-top"
+                            alt="Food">
+
+                        <h5 class="item-name">Special Meal</h5>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="card-text">
+                            A tasty meal made with fresh and quality ingredients.
+                        </p>
+
+                        <div class="price-order">
+                            <span class="price">$10.99</span>
+                            <a href="#" class="btn btn-order">Order Now</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Card 6 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card product-card">
+
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add"
+                            class="card-img-top"
+                            alt="Sandwich">
+
+                        <h5 class="item-name">Chicken Sandwich</h5>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="card-text">
+                            Crispy chicken with fresh vegetables and sauce.
+                        </p>
+
+                        <div class="price-order">
+                            <span class="price">$9.99</span>
+                            <a href="#" class="btn btn-order">Order Now</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="container my-5">
+            <div class="product-type">
+                <h2> PIZZA</h2>
+            </div>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card product-card">
+
+                        <div class="image-container">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38"
+                                class="card-img-top"
+                                alt="Pizza">
+                            <h5 class="item-name">Delicious Pizza</h5>
+                        </div>
+
+                        <div class="card-body">
+                            <p class="card-text">
+                                Freshly baked pizza with cheese and delicious toppings.
+                            </p>
+
+                            <div class="price-order">
+                                <span class="price">$12.99</span>
+                                <a href="#" class="btn btn-order">Order Now</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card product-card">
+
+                        <div class="image-container">
+                            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349"
+                                class="card-img-top"
+                                alt="Burger">
+
+                            <h5 class="item-name">Classic Burger</h5>
+                        </div>
+
+                        <div class="card-body">
+                            <p class="card-text">
+                                Juicy beef burger served with fresh vegetables.
+                            </p>
+
+                            <div class="price-order">
+                                <span class="price">$8.99</span>
+                                <a href="#" class="btn btn-order">Order Now</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Card 3 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card product-card">
+
+                        <div class="image-container">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+                                class="card-img-top"
+                                alt="Food">
+
+                            <h5 class="item-name">Special Meal</h5>
+                        </div>
+
+                        <div class="card-body">
+                            <p class="card-text">
+                                A tasty meal made with fresh and quality ingredients.
+                            </p>
+
+                            <div class="price-order">
+                                <span class="price">$10.99</span>
+                                <a href="#" class="btn btn-order">Order Now</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Card 4 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card product-card">
+
+                        <div class="image-container">
+                            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add"
+                                class="card-img-top"
+                                alt="Sandwich">
+
+                            <h5 class="item-name">Chicken Sandwich</h5>
+                        </div>
+
+                        <div class="card-body">
+                            <p class="card-text">
+                                Crispy chicken with fresh vegetables and sauce.
+                            </p>
+
+                            <div class="price-order">
+                                <span class="price">$9.99</span>
+                                <a href="#" class="btn btn-order">Order Now</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card product-card">
+
+                        <div class="image-container">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+                                class="card-img-top"
+                                alt="Food">
+
+                            <h5 class="item-name">Special Meal</h5>
+                        </div>
+
+                        <div class="card-body">
+                            <p class="card-text">
+                                A tasty meal made with fresh and quality ingredients.
+                            </p>
+
+                            <div class="price-order">
+                                <span class="price">$10.99</span>
+                                <a href="#" class="btn btn-order">Order Now</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Card 6 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card product-card">
+
+                        <div class="image-container">
+                            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add"
+                                class="card-img-top"
+                                alt="Sandwich">
+
+                            <h5 class="item-name">Chicken Sandwich</h5>
+                        </div>
+
+                        <div class="card-body">
+                            <p class="card-text">
+                                Crispy chicken with fresh vegetables and sauce.
+                            </p>
+
+                            <div class="price-order">
+                                <span class="price">$9.99</span>
+                                <a href="#" class="btn btn-order">Order Now</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer>
+        <p>© 2024 FoodWagon. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy</a>
+        </div>
+    </footer>
+    <script src="jav.js"></script>
+</body>
+</html>
